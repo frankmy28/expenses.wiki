@@ -1,3 +1,3 @@
 **Welcome to the expenses wiki!**
 
-[User Guide](UserGuide)
+[User Guide](User Guide)

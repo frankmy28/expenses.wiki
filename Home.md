@@ -1,1 +1,1 @@
-Welcome to the expenses wiki!
+**Welcome to the expenses wiki!**
